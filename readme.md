@@ -1,0 +1,1 @@
+Untuk Run Project buka new terminal npm install - npm run dev
